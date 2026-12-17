@@ -1,9 +1,9 @@
-﻿<h1 align="center">Little Note - Kotlin (Compose)</h1>
+<h1 align="center">Little Note - Kotlin (Compose)</h1>
 
 <p align="center">
  <a><img alt="Min SDK" src="https://img.shields.io/badge/Min SDK-24-020290?logo=android&logoColor=white"/></a>
  <a><img alt="Target SDK" src="https://img.shields.io/badge/Target SDK-37-0EB265?logo=android&logoColor=0EB265"/></a>
- <a href="https://kotlinlang.org"><img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.4.20-blue?logo=kotlin&logoColor=white"/></a>
+ <a href="https://kotlinlang.org"><img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.5.0-blue?logo=kotlin&logoColor=white"/></a>
  <a href="https://opensource.org/licenses/MIT"><img alt="License" src="https://img.shields.io/badge/License-MIT-CC9900?logo=MIT&logoColor=white"/></a>
 </p>
 
@@ -13,7 +13,7 @@
 
 ---
 
-## 📱 Screenshots
+## ?? Screenshots
 
 ### Day Mode
 Splash | Save Note | Login 
@@ -43,7 +43,7 @@ Add/Edit Note | Details | Login Note
 
 ---
 
-### ✨ Core Functionalities
+### ? Core Functionalities
 *   **Robust Authentication Flow**: Secure identity management via **Firebase Authentication**.
 *   **Dynamic Note Orchestration**: Full CRUD operations for managing personal records through a refined interface.
 *   **Granular Privacy Controls**: Secure sensitive content using specialized **Private Note** lockers.
@@ -55,7 +55,7 @@ Add/Edit Note | Details | Login Note
 
 ---
 
-## 🛠️ Built With
+## ??? Built With
 *   **Language:** [Kotlin](https://kotlinlang.org/)
 *   **UI Framework:** Material Design 3, ViewBinding
 *   **Database:** [Room](https://developer.android.com/training/data-storage/room)
@@ -68,34 +68,34 @@ Add/Edit Note | Details | Login Note
 
 ---
 
-### 🏗️ Technical Architecture
+### ??? Technical Architecture
 The application is engineered using **MVVM (Model-View-ViewModel)** architectural patterns, strictly adhering to **Clean Architecture** principles and **Jetpack Compose** for modern, declarative UI development.
 
 ```text
 app/src/main/java/com/flatcode/littlenotecompose/
-├── data/               # Data Layer (Local & Remote)
-│   ├── dao/            # Room Database DAOs
-│   ├── database/       # Room Database Configuration
-│   ├── model/          # Data Entities & Models
-│   ├── repository/     # Repository Pattern Implementation
-│   └── sync/           # Firebase Sync Logic
-├── di/                 # Dependency Injection (Hilt modules)
-├── functions/          # Specialized Workflows (AppFunctions)
-├── ui/                 # Presentation Layer (Jetpack Compose)
-│   ├── auth/           # Authentication (Login, Register, Forget Password)
-│   ├── components/     # Reusable UI Components
-│   ├── home/           # Dashboard
-│   ├── main/           # Main Activity Entry Point
-│   ├── note/           # Note Operations (Add, Edit, Details)
-│   ├── splash/         # Splash Activity
-│   └── theme/          # Theme, Colors, Dimensions & Strings
-├── utils/              # Extensions, Constants & Utility Classes
-└── viewmodel/          # Logic Layer (State Management & UI Logic)
++-- data/               # Data Layer (Local & Remote)
+�   +-- dao/            # Room Database DAOs
+�   +-- database/       # Room Database Configuration
+�   +-- model/          # Data Entities & Models
+�   +-- repository/     # Repository Pattern Implementation
+�   +-- sync/           # Firebase Sync Logic
++-- di/                 # Dependency Injection (Hilt modules)
++-- functions/          # Specialized Workflows (AppFunctions)
++-- ui/                 # Presentation Layer (Jetpack Compose)
+�   +-- auth/           # Authentication (Login, Register, Forget Password)
+�   +-- components/     # Reusable UI Components
+�   +-- home/           # Dashboard
+�   +-- main/           # Main Activity Entry Point
+�   +-- note/           # Note Operations (Add, Edit, Details)
+�   +-- splash/         # Splash Activity
+�   +-- theme/          # Theme, Colors, Dimensions & Strings
++-- utils/              # Extensions, Constants & Utility Classes
++-- viewmodel/          # Logic Layer (State Management & UI Logic)
 ```
 
 ---
 
-## 🚀 Getting Started
+## ?? Getting Started
 
 ### Prerequisites
 *   Android Studio Ladybug or newer.
@@ -114,7 +114,7 @@ app/src/main/java/com/flatcode/littlenotecompose/
 
 ---
 
-### 🛠️ Technology Stack
+### ??? Technology Stack
 *   **Language**: Kotlin (Modern, expressive, and safe development).
 *   **Dependency Injection**: **Dagger Hilt** (Simplified, standard DI for Android).
 *   **Cloud Infrastructure**: **Firebase** (Scalable authentication and real-time NoSQL storage).
@@ -128,7 +128,7 @@ app/src/main/java/com/flatcode/littlenotecompose/
 
 ---
 
-## 🔗 Links & Resources
+## ?? Links & Resources
 *   **Legacy Versions:**
     *   [Kotlin Code Version](https://github.com/selimdawa/LittleNoteKotlin/)
     *   [Kotlin Old Code Version](https://github.com/selimdawa/LittleNoteKotlinOld/)
@@ -137,5 +137,5 @@ app/src/main/java/com/flatcode/littlenotecompose/
 
 ---
 
-## 📜 License
+## ?? License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
